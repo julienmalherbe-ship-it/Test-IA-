@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { NextRequest, NextResponse } from "next/server";
 import { store } from "@/lib/store";
 import { QuizGame } from "@/lib/types";

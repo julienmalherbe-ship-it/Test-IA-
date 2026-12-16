@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { NextResponse } from "next/server";
 import { store } from "@/lib/store";
 import { buildLeaderboard } from "@/lib/scoring";
