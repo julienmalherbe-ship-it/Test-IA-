@@ -64,7 +64,7 @@ export default function Announcement({ qrDataUrl }: { qrDataUrl: string }) {
           {status === "lobby" && <span className="badge">En attente de lancement</span>}
           {status === "running" && (
             <span className="badge" style={{ borderColor: "var(--success)", color: "var(--success)" }}>
-              Question {Math.min(info?.state.currentQuestionIndex! + 1, info.game?.questionCount ?? 0)} en cours
+              Question {Math.min((info?.state.currentQuestionIndex ?? 0) + 1, info?.game?.questionCount ?? 0)} en cours
             </span>
           )}
           {status === "finished" && <span className="badge">Partie terminée — voir le classement</span>}
